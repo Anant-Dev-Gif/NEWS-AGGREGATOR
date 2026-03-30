@@ -65,7 +65,7 @@ export default function Home() {
         
         <div className="w-full max-w-7xl mx-auto border-t border-border mt-4 pt-2 flex justify-center relative z-10">
           <p className="text-sm font-sans tracking-widest uppercase text-muted-foreground">
-            The Front Pages &bull; Curated Headlines &bull; Real-time
+            Today's Top Headlines From India's Leading Newspapers
           </p>
         </div>
       </header>

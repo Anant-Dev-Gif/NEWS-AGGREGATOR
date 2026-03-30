@@ -36,10 +36,20 @@ export default function Home() {
           <button 
             data-testid="button-theme-toggle"
             onClick={toggleTheme}
-            className="p-2 rounded-full hover:bg-muted transition-colors"
+            className="flex items-center gap-2 px-3 py-1.5 rounded-full border border-border hover:bg-muted transition-all text-sm font-sans font-medium text-foreground"
             aria-label="Toggle dark mode"
           >
-            {theme === "dark" ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            {theme === "dark" ? (
+              <>
+                <Sun className="w-4 h-4" />
+                <span className="hidden sm:inline">Light</span>
+              </>
+            ) : (
+              <>
+                <Moon className="w-4 h-4" />
+                <span className="hidden sm:inline">Dark</span>
+              </>
+            )}
           </button>
         </div>
 

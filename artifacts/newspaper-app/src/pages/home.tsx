@@ -57,7 +57,8 @@ export default function Home() {
           initial={{ y: 20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-          className="text-5xl md:text-7xl lg:text-8xl font-black font-serif text-center tracking-widest relative z-10 my-2"
+          className="text-5xl md:text-7xl lg:text-8xl font-black font-serif text-center tracking-tighter relative z-10 my-2"
+          style={{ wordSpacing: "0.4em" }}
         >
           NEWS AGGREGATOR
         </motion.h1>

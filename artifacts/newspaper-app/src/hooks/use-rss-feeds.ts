@@ -73,25 +73,11 @@ export const NEWSPAPERS: NewspaperConfig[] = [
     logoText: "ET"
   },
   {
-    id: "deccan-herald",
-    name: "Deccan Herald",
-    rssUrl: "https://www.deccanherald.com/feed",
-    color: "#BF360C",
-    logoText: "DH"
-  },
-  {
     id: "india-today",
     name: "India Today",
     rssUrl: "https://www.indiatoday.in/rss/1206514",
     color: "#283593",
     logoText: "IT"
-  },
-  {
-    id: "the-week",
-    name: "The Week",
-    rssUrl: "https://www.theweek.in/news/india.rss",
-    color: "#6A1B9A",
-    logoText: "TW"
   }
 ];
 

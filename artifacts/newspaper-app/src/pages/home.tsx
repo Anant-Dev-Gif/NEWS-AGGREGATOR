@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { format } from "date-fns";
 import { motion, AnimatePresence } from "framer-motion";
-import { Moon, Sun, ExternalLink, Calendar, ChevronRight, X } from "lucide-react";
+import { Moon, Sun, ExternalLink, Calendar, ChevronRight } from "lucide-react";
 import { useRssFeeds, NEWSPAPERS, NewspaperConfig, FeedItem } from "@/hooks/use-rss-feeds";
 import { useTheme } from "@/components/theme-provider";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -190,30 +190,21 @@ function FeedModal({
     <Dialog open={true} onOpenChange={(open) => !open && onClose()}>
       <DialogContent className="max-w-4xl max-h-[90vh] p-0 gap-0 overflow-hidden flex flex-col border-0 rounded-none md:rounded-lg shadow-2xl">
         <DialogHeader className="p-0 border-b-4" style={{ borderColor: paper.color }}>
-          <div className="bg-card p-6 md:p-8 flex items-center justify-between relative">
-            <div className="flex items-center gap-4">
-              <div 
-                className="w-14 h-14 flex items-center justify-center rounded text-white font-serif font-bold text-2xl"
-                style={{ backgroundColor: paper.color }}
-              >
-                {paper.logoText}
-              </div>
-              <div>
-                <DialogTitle className="text-3xl md:text-5xl font-serif font-black tracking-tight text-foreground">
-                  {paper.name}
-                </DialogTitle>
-                <DialogDescription className="text-sm font-sans tracking-widest uppercase mt-1">
-                  Top Stories
-                </DialogDescription>
-              </div>
-            </div>
-            <button 
-              onClick={onClose}
-              data-testid="button-close-modal"
-              className="absolute right-6 top-6 p-2 rounded-full hover:bg-muted transition-colors"
+          <div className="bg-card p-6 md:p-8 flex items-center gap-4">
+            <div 
+              className="w-14 h-14 flex items-center justify-center rounded text-white font-serif font-bold text-2xl shrink-0"
+              style={{ backgroundColor: paper.color }}
             >
-              <X className="w-5 h-5" />
-            </button>
+              {paper.logoText}
+            </div>
+            <div>
+              <DialogTitle className="text-3xl md:text-5xl font-serif font-black tracking-tight text-foreground">
+                {paper.name}
+              </DialogTitle>
+              <DialogDescription className="text-sm font-sans tracking-widest uppercase mt-1">
+                Top Stories
+              </DialogDescription>
+            </div>
           </div>
         </DialogHeader>
 

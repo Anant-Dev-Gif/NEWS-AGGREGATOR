@@ -59,7 +59,7 @@ export default function Home() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="text-5xl md:text-7xl lg:text-8xl font-black font-serif text-center tracking-tighter relative z-10 my-2"
         >
-          INDIA TODAY
+          NEWS AGGREGATOR
         </motion.h1>
         
         <div className="w-full max-w-7xl mx-auto border-t border-border mt-4 pt-2 flex justify-center relative z-10">
@@ -86,7 +86,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-border py-8 mt-auto text-center font-sans text-xs text-muted-foreground">
-        <p>&copy; {today.getFullYear()} India Today Digital Newsstand. Powered by RSS.</p>
+        <p>&copy; {today.getFullYear()} News Aggregator. Powered by RSS.</p>
       </footer>
 
       {/* Detail Modal */}

@@ -66,32 +66,32 @@ export const NEWSPAPERS: NewspaperConfig[] = [
     logoText: "MI"
   },
   {
-    id: "business-standard",
-    name: "Business Standard",
-    rssUrl: "https://www.business-standard.com/rss/home_page_top_stories.rss",
+    id: "economic-times",
+    name: "Economic Times",
+    rssUrl: "https://economictimes.indiatimes.com/rssfeedstopstories.cms",
     color: "#4527A0",
-    logoText: "BS"
+    logoText: "ET"
   },
   {
     id: "deccan-herald",
     name: "Deccan Herald",
-    rssUrl: "https://www.deccanherald.com/rss-feed/national",
+    rssUrl: "https://www.deccanherald.com/feed",
     color: "#BF360C",
     logoText: "DH"
   },
   {
-    id: "the-wire",
-    name: "The Wire",
-    rssUrl: "https://thewire.in/feed",
+    id: "india-today",
+    name: "India Today",
+    rssUrl: "https://www.indiatoday.in/rss/1206514",
     color: "#283593",
-    logoText: "TW"
+    logoText: "IT"
   },
   {
-    id: "tribune",
-    name: "The Tribune",
-    rssUrl: "https://www.tribuneindia.com/rss/feed",
+    id: "the-week",
+    name: "The Week",
+    rssUrl: "https://www.theweek.in/news/india.rss",
     color: "#6A1B9A",
-    logoText: "TT"
+    logoText: "TW"
   }
 ];
 

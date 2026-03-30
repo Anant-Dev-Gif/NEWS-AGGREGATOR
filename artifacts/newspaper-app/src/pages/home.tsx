@@ -71,7 +71,7 @@ export default function Home() {
 
       {/* Main Content */}
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 py-10 relative">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8 lg:gap-10">
           {NEWSPAPERS.map((paper, i) => (
             <NewspaperCard 
               key={paper.id} 
@@ -135,7 +135,7 @@ function NewspaperCard({
           >
             {paper.logoText}
           </div>
-          <h2 className="text-3xl font-serif font-bold text-card-foreground tracking-tight group-hover:underline decoration-2 underline-offset-4 truncate">
+          <h2 className="text-2xl font-serif font-bold text-card-foreground tracking-tight group-hover:underline decoration-2 underline-offset-4 leading-tight">
             {paper.name}
           </h2>
         </div>

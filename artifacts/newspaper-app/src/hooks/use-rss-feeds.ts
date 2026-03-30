@@ -50,6 +50,48 @@ export const NEWSPAPERS: NewspaperConfig[] = [
     rssUrl: "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
     color: "#2E7D32",
     logoText: "HT"
+  },
+  {
+    id: "ndtv",
+    name: "NDTV",
+    rssUrl: "https://feeds.feedburner.com/NDTV-LatestNews",
+    color: "#C62828",
+    logoText: "ND"
+  },
+  {
+    id: "mint",
+    name: "Mint",
+    rssUrl: "https://www.livemint.com/rss/news",
+    color: "#00695C",
+    logoText: "MI"
+  },
+  {
+    id: "business-standard",
+    name: "Business Standard",
+    rssUrl: "https://www.business-standard.com/rss/home_page_top_stories.rss",
+    color: "#4527A0",
+    logoText: "BS"
+  },
+  {
+    id: "deccan-herald",
+    name: "Deccan Herald",
+    rssUrl: "https://www.deccanherald.com/rss-feed/national",
+    color: "#BF360C",
+    logoText: "DH"
+  },
+  {
+    id: "the-wire",
+    name: "The Wire",
+    rssUrl: "https://thewire.in/feed",
+    color: "#283593",
+    logoText: "TW"
+  },
+  {
+    id: "tribune",
+    name: "The Tribune",
+    rssUrl: "https://www.tribuneindia.com/rss/feed",
+    color: "#6A1B9A",
+    logoText: "TT"
   }
 ];
 
